@@ -1,0 +1,48 @@
+{
+  "name": "benchx",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI command benchmarking suite and statistical runner with warmups and comparisons",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "benchx": "./bin/benchx.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xxnetme/benchx.git"
+  },
+  "keywords": [
+    "benchmark",
+    "hyperfine",
+    "performance",
+    "cli",
+    "profiling",
+    "speed",
+    "devtools",
+    "latency"
+  ],
+  "author": "xxnetme",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xxnetme/benchx/issues"
+  },
+  "homepage": "https://github.com/xxnetme/benchx#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3"
+  }
+}
