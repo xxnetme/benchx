@@ -14,8 +14,12 @@
 A lightweight, zero-dependency alternative to `hyperfine` built for Node.js environments and CI/CD pipelines.
 
 ```bash
-npx benchx "node script.js" "bun script.js"
+npm i -g github:xxnetme/benchx && benchx "node script.js" "bun script.js"
 ```
+
+> **Install:** the npm name `benchx` is held by an empty package (no versions, no maintainers), so `npx benchx`
+> does not run this tool. Publish under a free name - `benchx-cli` - and change the `bin` entry, or install from the
+> repository with `npm i -g github:xxnetme/benchx`.
 
 </div>
 
